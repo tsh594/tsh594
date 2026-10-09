@@ -18,7 +18,8 @@ I enjoy turning raw data into insights and building efficient technical solution
 ### Programming & Development
 - Python  
 - SQL  
-- Java  
+- Java
+- Kotlin 
 - JavaScript  
 - React (Vite)  
 
