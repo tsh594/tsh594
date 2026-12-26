@@ -1,6 +1,6 @@
 # Tasneem Shabana
 
-**AI-Assisted Builder · Educator · Human-in-the-Loop AI Evaluation**
+**AI-Assisted Builder · Educator · Human-in-the-Loop AI Evaluation**<br>
 Fairfax, VA · Arabic & English · [LinkedIn](https://www.linkedin.com/in/tasneem-shabana/) · tshabana2001@gmail.com
 
 I build working tools by directing AI, mostly Claude, and then I test and verify every result myself. My background is in human-in-the-loop AI evaluation, where my job was to catch what models get wrong. I'm also a teacher at heart: a literacy tutor, a former CS teaching assistant, and a bilingual Arabic/English tutor.
@@ -13,7 +13,7 @@ I build working tools by directing AI, mostly Claude, and then I test and verify
 
 **[Safe Space: Bridges to Connection](https://github.com/tsh594/safe-space-bridges-to-connection)**: A calm 3D space in the browser where people with social anxiety can rehearse hard conversations, with a gentle "Tone Coach." Built with Firebase AI Logic for the #BuildHybridAI 2026 Hackathon.
 
-**[QNX-Gate](https://github.com/parth33320/qnx-codegeist)**: A team hackathon project that catches software updates that would make safety-critical systems miss real-time deadlines, suggests a fix with AI, and requires a human to approve. I did most of the coding, the UI and design, and the video demos.
+**[QNX-Gate](https://github.com/parth33320/qnx-codegeist)**: A team hackathon project that catches software updates that would make safety-critical systems miss real-time deadlines, suggests a fix with AI, and requires a human to approve. I did most of the coding, the UI and design, and the video demos, and my pull request fixing the fault demo was merged.
 
 **[DataDoctor](https://github.com/tsh594/datadoctor)**: A Python tool with a Streamlit interface that diagnoses messy data and prepares it for machine learning.
 
